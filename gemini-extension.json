@@ -1,0 +1,10 @@
+{
+  "name": "juvo-legal",
+  "version": "0.1.0",
+  "description": "Official Estonian and EU law text, citation checks and the law as of a day, read from the publishers.",
+  "mcpServers": {
+    "juvo-legal": {
+      "httpUrl": "https://mcp.juvolegal.com/mcp"
+    }
+  }
+}
