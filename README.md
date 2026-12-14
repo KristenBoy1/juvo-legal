@@ -1,6 +1,6 @@
 # Juvo Legal for Gemini CLI
 
-This extension adds the Juvo Legal connector to Gemini CLI. With it, Gemini reads Estonian and EU law from the official publishers: the text of a section or article as it stands today or on a day you name, a check of the citations in a draft, and the versions a section has had. Every result links to the official publisher, Riigi Teataja or the EU Publications Office.
+This extension adds the Juvo Legal connector to Gemini CLI. With it, Gemini reads Estonian and EU law from the official publishers: the text of a section or article as it stands today or on a day you name, a check of the citations in a draft, the versions a section has had, and Estonian court decisions: each numbered point marked as the facts, a party's position, the lower court's view or the court's own reasoning, with the resolution, and lists of decisions by court, period or cited provision. Every result links to the official publisher, Riigi Teataja or the EU Publications Office.
 
 ## Install
 
@@ -16,7 +16,7 @@ The tools take short inputs only: an act and a section, citations, a day, or a s
 
 ## What it is not
 
-It gives the text of the law, not legal advice. It does not cover court decisions yet. A lawyer confirms a decision with real consequences.
+It gives the text of the law, not legal advice. Court decisions are Estonian decisions as Riigi Teataja publishes them, with personal names hidden; the collection does not yet hold every published decision. A lawyer confirms a decision with real consequences.
 
 ## More
 
